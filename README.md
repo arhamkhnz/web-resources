@@ -29,6 +29,7 @@
 ### Typography
 
 - [Woven Type](https://airfan003.github.io/WeavingType/) — A browser-based poster editor for creating interactive woven typography with configurable threads, colors, and exports.
+- [Prism](https://thamaraiselvans2005.github.io/prism/) — Compare how translated button labels wrap as type size and available width change.
 
 ### Interactive Effects
 
